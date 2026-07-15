@@ -28,3 +28,7 @@ Put information in the surface intended for its reader:
 - Go comments document exported API semantics and implementation constraints.
 
 Link to the canonical document instead of copying detailed usage guidance or JSON field contracts elsewhere.
+
+## Maintainer releases
+
+Maintainers publishing a version should follow the [release procedure](docs/releasing.md).

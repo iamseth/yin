@@ -9,6 +9,7 @@ Give each documentation surface one reader and one job:
 - `README.md` is the front door for prospective and new users. Keep installation, a correct first success path, the current feature summary, and links to deeper material there; do not turn it into a comprehensive manual.
 - `docs/usage-guide.md` serves users choosing how to operate yin. Put workflow judgment, tradeoffs, catch-up patterns, and guidance about when to use snapshots, deltas, or projections there.
 - `docs/json-formats.md` serves implementers who persist or exchange encoded artifacts. Put exact JSON artifact contracts, field meanings, examples, validation behavior, and compatibility boundaries there.
+- `docs/releasing.md` serves maintainers publishing tagged versions. Put release preparation, version tagging, workflow verification, and failure recovery there.
 - `DECISIONS.md` serves maintainers and future agents looking for the rationale behind settled design choices. Record why a direction was chosen rather than repeating user instructions or current format definitions.
 - `BACKLOG.md` serves maintainers and agents coordinating active planning. Keep prospective work, priorities, and unresolved follow-ups there; it is not documentation of shipped behavior.
 - Go comments serve API consumers reading package documentation and maintainers reading the implementation. Document exported API semantics, invariants, and non-obvious implementation constraints close to the code.
